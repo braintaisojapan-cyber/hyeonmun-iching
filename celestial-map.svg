@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-label="황금빛 천구와 별자리를 현대적으로 재해석한 천문도">
+  <defs>
+    <radialGradient id="halo"><stop offset="0" stop-color="#ffe9a1" stop-opacity=".15"/><stop offset=".35" stop-color="#d9b954" stop-opacity=".045"/><stop offset="1" stop-color="#09152d" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-200%" y="-200%" width="400%" height="400%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="18"/></filter>
+    <g id="star"><circle r="2.4" fill="#ffe9a4"/><circle r="7" fill="#d9b85e" opacity=".1"/></g>
+    <g id="bright"><path d="M0-10 1.4-1.4 10 0 1.4 1.4 0 10-1.4 1.4-10 0-1.4-1.4Z" fill="#fff0b2" filter="url(#glow)"/><circle r="2.5" fill="#fff8da"/></g>
+  </defs>
+  <circle cx="700" cy="465" r="420" fill="url(#halo)"/>
+  <circle cx="700" cy="465" r="350" fill="none" stroke="#d8b757" stroke-opacity=".29" stroke-width="1.2"/>
+  <circle cx="700" cy="465" r="318" fill="none" stroke="#efd37b" stroke-opacity=".12"/>
+  <circle cx="700" cy="465" r="238" fill="none" stroke="#cda94a" stroke-opacity=".12"/>
+  <circle cx="700" cy="465" r="118" fill="none" stroke="#f1d985" stroke-opacity=".15"/>
+  <ellipse cx="700" cy="465" rx="344" ry="116" transform="rotate(-17 700 465)" fill="none" stroke="#e1c060" stroke-opacity=".25" stroke-width="1.2"/>
+  <ellipse cx="700" cy="465" rx="302" ry="215" transform="rotate(26 700 465)" fill="none" stroke="#9e8544" stroke-opacity=".11"/>
+  <path d="M350 465h700M700 115v700" stroke="#d0af55" stroke-opacity=".09"/>
+  <path d="M700 115 709 132M700 815 691 798M350 465 368 458M1050 465 1032 472M451 216 468 225M949 216 934 230M451 714 466 699M949 714 932 703" stroke="#f0d67f" stroke-opacity=".34"/>
+  <g fill="none" stroke="#dfbd60" stroke-opacity=".34" stroke-width="1.15">
+    <path d="M425 331 478 294 535 322 572 272 625 294"/><path d="M425 331 396 387 445 416 493 389"/>
+    <path d="M755 223 793 273 848 249 878 305 922 327"/><path d="M793 273 748 318 786 358 842 346"/>
+    <path d="M497 545 545 510 592 552 641 520 675 566 728 542"/>
+    <path d="M777 526 825 491 873 531 921 495 968 540"/><path d="M825 491 806 438 850 409 889 444"/>
+    <path d="M544 663 596 626 639 658 681 623 722 665 770 636"/>
+    <path d="M300 219 337 244 369 207 410 232"/><path d="M1042 191 1080 230 1124 207 1165 249"/>
+    <path d="M233 586 278 549 318 590 364 558"/><path d="M1052 604 1104 568 1145 613 1193 577"/>
+    <path d="M660 382 700 349 741 382 728 427 700 451 668 425Z"/>
+  </g>
+  <g opacity=".95">
+    <use href="#star" x="425" y="331"/><use href="#star" x="478" y="294"/><use href="#star" x="535" y="322"/><use href="#star" x="572" y="272"/><use href="#star" x="625" y="294"/>
+    <use href="#star" x="396" y="387"/><use href="#star" x="445" y="416"/><use href="#star" x="493" y="389"/>
+    <use href="#star" x="755" y="223"/><use href="#star" x="793" y="273"/><use href="#star" x="848" y="249"/><use href="#star" x="878" y="305"/><use href="#star" x="922" y="327"/>
+    <use href="#star" x="748" y="318"/><use href="#star" x="786" y="358"/><use href="#star" x="842" y="346"/>
+    <use href="#star" x="497" y="545"/><use href="#star" x="545" y="510"/><use href="#star" x="592" y="552"/><use href="#star" x="641" y="520"/><use href="#star" x="675" y="566"/><use href="#star" x="728" y="542"/>
+    <use href="#star" x="777" y="526"/><use href="#star" x="825" y="491"/><use href="#star" x="873" y="531"/><use href="#star" x="921" y="495"/><use href="#star" x="968" y="540"/>
+    <use href="#star" x="806" y="438"/><use href="#star" x="850" y="409"/><use href="#star" x="889" y="444"/>
+    <use href="#star" x="544" y="663"/><use href="#star" x="596" y="626"/><use href="#star" x="639" y="658"/><use href="#star" x="681" y="623"/><use href="#star" x="722" y="665"/><use href="#star" x="770" y="636"/>
+    <use href="#star" x="300" y="219"/><use href="#star" x="337" y="244"/><use href="#star" x="369" y="207"/><use href="#star" x="410" y="232"/>
+    <use href="#star" x="1042" y="191"/><use href="#star" x="1080" y="230"/><use href="#star" x="1124" y="207"/><use href="#star" x="1165" y="249"/>
+    <use href="#star" x="233" y="586"/><use href="#star" x="278" y="549"/><use href="#star" x="318" y="590"/><use href="#star" x="364" y="558"/>
+    <use href="#star" x="1052" y="604"/><use href="#star" x="1104" y="568"/><use href="#star" x="1145" y="613"/><use href="#star" x="1193" y="577"/>
+  </g>
+  <g fill="#f7dda0" opacity=".66">
+    <circle cx="143" cy="161" r="1.3"/><circle cx="211" cy="324" r="1"/><circle cx="284" cy="116" r="1.5"/><circle cx="361" cy="727" r="1.1"/><circle cx="444" cy="792" r="1.7"/><circle cx="512" cy="173" r="1"/><circle cx="583" cy="741" r="1.4"/><circle cx="624" cy="111" r="1"/><circle cx="746" cy="94" r="1.4"/><circle cx="806" cy="754" r="1"/><circle cx="914" cy="142" r="1.5"/><circle cx="998" cy="737" r="1.2"/><circle cx="1098" cy="354" r="1.6"/><circle cx="1247" cy="405" r="1"/><circle cx="1284" cy="185" r="1.4"/><circle cx="1236" cy="713" r="1.2"/>
+  </g>
+  <use href="#bright" x="700" y="349"/><use href="#bright" x="572" y="272"/><use href="#bright" x="922" y="327"/><use href="#bright" x="318" y="590"/><use href="#bright" x="1104" y="568"/>
+  <circle cx="700" cy="465" r="28" fill="#e7c668" opacity=".035" filter="url(#soft)"/>
+</svg>

@@ -1,0 +1,49 @@
+:root{--celestial-gold:#e8cb78;--celestial-pale:#fff1bd;--celestial-navy:#020918}
+html{background:#010511}
+body{
+  background:
+    radial-gradient(ellipse at 50% 23%,rgba(217,174,67,.07),transparent 25rem),
+    radial-gradient(ellipse at 16% 44%,rgba(19,52,101,.24),transparent 38rem),
+    radial-gradient(ellipse at 86% 39%,rgba(17,44,91,.2),transparent 38rem),
+    linear-gradient(155deg,#01040e 0%,#031026 45%,#06142b 68%,#010611 100%)!important
+}
+.grain{
+  position:fixed!important;inset:0!important;z-index:0!important;opacity:.88!important;
+  background-image:url("celestial-map.svg")!important;
+  background-repeat:no-repeat!important;
+  background-position:center 4.5rem!important;
+  background-size:min(1420px,128vw) auto!important;
+  animation:celestial-breathe 16s ease-in-out infinite alternate!important;
+  mix-blend-mode:screen
+}
+.grain:before{
+  opacity:.7!important;
+  background:
+    radial-gradient(circle at 8% 18%,rgba(255,240,184,.95) 0 1px,transparent 2px),
+    radial-gradient(circle at 19% 73%,rgba(194,217,244,.75) 0 1.2px,transparent 2.2px),
+    radial-gradient(circle at 31% 12%,rgba(255,222,128,.8) 0 .8px,transparent 2px),
+    radial-gradient(circle at 71% 16%,rgba(245,231,188,.9) 0 1.2px,transparent 2.5px),
+    radial-gradient(circle at 88% 66%,rgba(185,213,241,.72) 0 1px,transparent 2px),
+    radial-gradient(circle at 95% 28%,rgba(255,230,150,.75) 0 .9px,transparent 2px)!important;
+  animation:celestial-twinkle 7s ease-in-out infinite alternate!important
+}
+.grain:after{
+  background:radial-gradient(circle at 50% 35%,rgba(255,219,110,.09),rgba(107,143,188,.025) 22%,transparent 47%)!important;
+  filter:blur(2px)!important
+}
+header,main,footer{position:relative;z-index:1}
+header{background:linear-gradient(90deg,rgba(1,6,18,.72),rgba(4,14,34,.88),rgba(1,6,18,.72))!important}
+.intro:before{
+  width:min(650px,88vw)!important;height:min(650px,88vw)!important;
+  background:radial-gradient(circle,rgba(255,226,132,.1) 0 2%,rgba(35,75,126,.075) 25%,transparent 61%)!important;
+  box-shadow:0 0 90px rgba(224,188,81,.055)!important
+}
+.eyebrow{color:#ead28c!important;letter-spacing:.2em!important}
+.intro h1 em{background:linear-gradient(105deg,#f4df9f 4%,#fff4ca 44%,#bdcee4 86%)!important;background-clip:text!important;-webkit-background-clip:text!important}
+.question-box,.result-grid,.verdict,.plain-guide,.change-flow{border-color:rgba(225,196,108,.25)!important}
+.primary{background:linear-gradient(115deg,#153251,#244f72 52%,#2d607e)!important;border-color:rgba(242,216,139,.72)!important}
+.brand{color:#fff2c4!important;text-shadow:0 0 18px rgba(239,207,110,.35)!important}
+@keyframes celestial-breathe{0%{opacity:.72;filter:brightness(.86) saturate(.88);transform:scale(1)}100%{opacity:.94;filter:brightness(1.08) saturate(1);transform:scale(1.012)}}
+@keyframes celestial-twinkle{0%{opacity:.38;filter:brightness(.8)}38%{opacity:.82;filter:brightness(1.15)}100%{opacity:.55;filter:brightness(.95)}}
+@media(max-width:700px){.grain{background-size:1050px auto!important;background-position:center 5rem!important;opacity:.72!important}}
+@media(prefers-reduced-motion:reduce){.grain,.grain:before{animation:none!important}}

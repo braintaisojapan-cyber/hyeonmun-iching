@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#101815">
+  <meta name="theme-color" content="#07071c">
   <title>현문 — 주역의 지혜를 묻다</title>
   <meta name="description" content="마음을 가다듬고 여섯 번의 동전으로 오늘의 주역 괘를 만나보세요.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="details.css">
-  <link rel="stylesheet" href="language.css">
+  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="details.css?v=12">
+  <link rel="stylesheet" href="language.css?v=12">
   <style>
     /* 본괘→변괘 안내는 이 문서 안에도 스타일을 두어 단독 업로드 때도 선명하게 보입니다. */
     .change-flow{display:block;margin:2.5rem 0;padding:2.25rem;border:3px solid #bd8d3f;background:#e9e4d6;color:#101815}
@@ -25,6 +25,23 @@
     .flow-arrow{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.flow-arrow i{font-size:3.4rem;line-height:1;color:#bd8d3f;font-style:normal}.flow-arrow strong{margin-top:.8rem;font-size:1.15rem;line-height:1.6;color:#101815}
     @media(max-width:700px){.change-flow{padding:1.6rem 1rem}.change-heading h3{font-size:1.65rem}.change-heading p{font-size:1rem}.change-steps{grid-template-columns:1fr}.flow-card{min-height:12rem}.flow-arrow i{transform:rotate(90deg)}.flow-arrow strong{margin-top:0}}
   </style>
+  <link rel="stylesheet" href="cosmic.css?v=12">
+  <style id="cosmic-fallback">
+    :root{--ink:#f8f3ff;--paper:#07071c;--jade:#a885ff;--gold:#ffda88;--muted:#c7bed9;--line:rgba(221,202,255,.24)}
+    html{background:#040412}body{color:var(--ink);background:radial-gradient(circle at 50% -5%,rgba(255,220,150,.2),transparent 26rem),radial-gradient(circle at 15% 32%,rgba(91,67,255,.25),transparent 31rem),radial-gradient(circle at 88% 38%,rgba(224,81,255,.18),transparent 30rem),linear-gradient(155deg,#040412,#0d0829 45%,#160b39 72%,#050518);min-height:100vh}
+    .grain{opacity:.75;background-image:radial-gradient(circle,rgba(255,255,255,.9) 0 1px,transparent 1.5px),radial-gradient(circle,rgba(191,158,255,.72) 0 1px,transparent 1.6px),radial-gradient(circle,rgba(255,216,135,.72) 0 1px,transparent 1.8px);background-size:73px 73px,127px 127px,191px 191px;background-position:0 0,23px 41px,77px 16px}
+    header{background:rgba(8,5,29,.62);border-color:rgba(230,211,255,.18);backdrop-filter:blur(18px)}.brand,.about{color:#fff5de}.brand{ text-shadow:0 0 18px rgba(255,218,136,.5)}.brand span,.lead,.question-echo{color:#c9bfd9}.about{border-color:#ffda88}.language a{color:#cbbde3!important}.language a.active{color:#ffe09b!important;border-color:#ffe09b!important}
+    .intro:before{content:"";position:absolute;z-index:-1;left:50%;top:42%;width:min(720px,95vw);height:min(720px,95vw);transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,237,183,.16),rgba(150,93,255,.12) 27%,transparent 68%)}.intro{position:relative}.eyebrow{color:#ffe09c;text-shadow:0 0 14px rgba(255,219,137,.5)}.intro h1{color:#fff;text-shadow:0 3px 30px rgba(152,111,255,.42)}.intro h1 em{color:transparent;background:linear-gradient(105deg,#fff0b7,#efb3ff 48%,#9deeff);background-clip:text;-webkit-background-clip:text}.intro h1 em:after{height:2px;background:linear-gradient(90deg,transparent,#ffd986,#a87aff,transparent);opacity:1}
+    .question-box{background:linear-gradient(135deg,rgba(31,20,76,.82),rgba(9,8,34,.82));border-color:rgba(221,195,255,.38);border-radius:22px;box-shadow:0 20px 60px rgba(1,1,18,.48),0 0 45px rgba(132,79,255,.12);backdrop-filter:blur(18px)}.question-box span{color:#ffe09a}.question-box textarea{color:#fff}.question-box textarea::placeholder{color:#9f94b2}.question-box small{color:#aaa0bd}
+    .primary{border:1px solid rgba(255,229,174,.7);border-radius:999px;background:linear-gradient(110deg,#5831b3,#8d55e7 50%,#b86bdc);color:#fff9e9;box-shadow:0 14px 36px rgba(88,43,186,.5),0 0 30px rgba(207,124,255,.23)}.primary:hover{box-shadow:0 18px 44px rgba(88,43,186,.6),0 0 36px rgba(255,217,139,.25)}
+    .line{background:linear-gradient(90deg,#fff0b7,#ffd16e);box-shadow:0 0 11px rgba(255,210,110,.8),0 0 25px rgba(178,109,255,.4);border-radius:4px}.line.yin{background:linear-gradient(90deg,#fff0b7 0 43%,transparent 43% 57%,#ffd16e 57%)}.coins i{border-color:#fff0b7;background:radial-gradient(circle at 35% 30%,#fff2b3,#c68531 72%);box-shadow:inset 0 0 0 4px rgba(255,245,196,.5),0 0 24px rgba(255,217,122,.5)}
+    .verdict,.result-grid,.plain-guide,.change-flow{color:#f7f1ff!important;background:linear-gradient(145deg,rgba(34,20,76,.86),rgba(8,8,31,.88))!important;border:1px solid rgba(218,192,255,.32)!important;border-radius:26px;box-shadow:0 22px 68px rgba(1,1,18,.48),inset 0 1px rgba(255,255,255,.06)}.result-grid{overflow:hidden}.hex-card{border-color:rgba(224,202,255,.2);background:radial-gradient(circle at 50% 35%,rgba(145,88,255,.18),transparent 65%)}.reading>p,.advice p,.verdict>p:not(.verdict-label){color:#d5cbdf}.advice{border-color:#ffda88}.advice b,.hex-card p{color:#ffdf98}
+    .plain-guide-head>span,.section-title>span,.verdict-badge,.change-heading>span{background:linear-gradient(135deg,#7046c4,#b66ddc)!important;color:white!important;border-radius:12px;box-shadow:0 0 20px rgba(182,108,222,.3)}.plain-summary,.structure-reading,.counseling-lead{color:#eee6f7;background:rgba(255,255,255,.06);border-color:#ffda88}.plain-grid article,.trigram-grid article,.topic-grid article,.flow-card{color:#f6efff!important;background:rgba(255,255,255,.06)!important;border:1px solid rgba(216,193,255,.22)!important;border-radius:18px}.plain-grid p,.trigram-grid p,.topic-grid p,.flow-card span{color:#d1c7dc!important}.plain-grid small,.trigram-grid small,.topic-grid article span,.flow-card small{color:#ffdf98!important}.reading-order{color:#cfc4da;background:rgba(8,7,30,.7);border-radius:16px}.reading-order strong{color:#fff}.flow-arrow strong{color:#fff!important}.change-heading p{color:#d0c5db!important}
+    .reflection{border:1px solid rgba(255,218,138,.3);border-radius:26px;background:radial-gradient(circle at 50% 0,rgba(154,88,242,.32),transparent 60%),linear-gradient(145deg,#160e3b,#080720);box-shadow:0 20px 60px rgba(1,1,17,.45)}.secondary{color:#f8f0ff;border-color:#ffda88;border-radius:999px;background:rgba(116,70,190,.18)}footer{background:#040313;color:#c6bbd3;border-top:1px solid rgba(218,197,255,.18)}dialog{color:#f5efff;background:linear-gradient(145deg,#1c1245,#090824)}dialog li span{color:#c7bcd4}
+  </style>
+  <link rel="stylesheet" href="refined.css?v=13">
+  <link rel="stylesheet" href="celestial.css?v=14">
+  <link rel="stylesheet" href="celestial-premium.css?v=15">
 </head>
 <body>
   <div class="grain"></div>

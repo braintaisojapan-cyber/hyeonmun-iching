@@ -1,0 +1,111 @@
+/* 현문 전용 천상열차분야지도풍 프리미엄 테마 */
+html{background:#01040b}
+body{
+  background:
+    radial-gradient(ellipse at 50% 0,rgba(27,56,91,.25),transparent 44rem),
+    linear-gradient(180deg,#01040b 0%,#031026 52%,#01050e 100%)!important
+}
+.grain{
+  position:fixed!important;
+  inset:0!important;
+  z-index:0!important;
+  opacity:1!important;
+  transform:none!important;
+  filter:none!important;
+  mix-blend-mode:normal!important;
+  background-color:#010712!important;
+  background-image:url("hyeonmun-celestial-chart-v2.png")!important;
+  background-repeat:no-repeat!important;
+  background-position:center top!important;
+  background-size:max(100vw,1672px) auto!important;
+  animation:celestial-chart-breathe 18s ease-in-out infinite alternate!important
+}
+.grain:before{
+  content:""!important;
+  position:absolute!important;
+  inset:0!important;
+  opacity:1!important;
+  background:
+    radial-gradient(ellipse at 50% 43%,rgba(1,7,18,.12) 0%,rgba(1,7,18,.5) 48%,transparent 72%),
+    linear-gradient(180deg,rgba(0,3,10,.06) 0%,rgba(1,6,16,.16) 54%,#020817 100%)!important;
+  animation:none!important
+}
+.grain:after{
+  content:""!important;
+  position:absolute!important;
+  inset:0!important;
+  background:
+    radial-gradient(circle at 50% 17%,rgba(255,220,115,.11),transparent 18rem),
+    linear-gradient(90deg,rgba(0,4,12,.25),transparent 20%,transparent 80%,rgba(0,4,12,.25))!important;
+  filter:none!important
+}
+header{
+  background:linear-gradient(180deg,rgba(1,5,14,.88),rgba(2,9,23,.56))!important;
+  border-bottom:1px solid rgba(229,196,99,.24)!important;
+  backdrop-filter:blur(16px) saturate(1.2)!important
+}
+.brand{color:#fff1b8!important;text-shadow:0 0 16px rgba(244,205,84,.45)!important}
+.brand span{color:#d7cda8!important}
+.about{border-color:rgba(232,202,111,.7)!important;color:#f6e9bd!important}
+.language a.active,.language a:hover{background:rgba(178,138,47,.18)!important;border-color:#e0bd61!important;color:#fff0b4!important}
+.intro{padding-top:8.5rem!important}
+.intro:before{
+  width:min(780px,96vw)!important;
+  height:min(660px,90vw)!important;
+  top:44%!important;
+  background:radial-gradient(ellipse,rgba(1,7,18,.82) 0 21%,rgba(2,9,24,.54) 43%,transparent 72%)!important;
+  box-shadow:none!important
+}
+.intro:after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  left:50%;top:39%;
+  width:min(540px,78vw);height:min(540px,78vw);
+  transform:translate(-50%,-50%);
+  border-radius:50%;
+  border:1px solid rgba(234,200,96,.17);
+  box-shadow:0 0 0 14px rgba(220,184,76,.025),0 0 75px rgba(229,191,77,.09),inset 0 0 55px rgba(223,188,81,.045);
+  pointer-events:none
+}
+.eyebrow{color:#f0d582!important;text-shadow:0 0 18px rgba(241,201,79,.45)!important;font-weight:700!important}
+.intro h1{color:#fffdf5!important;text-shadow:0 4px 18px rgba(0,0,0,.9),0 0 34px rgba(0,5,14,.88)!important}
+.intro h1 em{
+  background:linear-gradient(105deg,#f1cc63 5%,#fff1b8 43%,#c9dded 85%)!important;
+  background-clip:text!important;-webkit-background-clip:text!important;
+  filter:drop-shadow(0 0 12px rgba(231,190,66,.26))!important
+}
+.lead{color:#d4d8dc!important;text-shadow:0 2px 10px #000!important}
+.question-box{
+  background:linear-gradient(145deg,rgba(3,13,31,.92),rgba(1,7,19,.96))!important;
+  border-color:rgba(229,198,104,.42)!important;
+  box-shadow:inset 0 1px rgba(255,247,214,.07),0 28px 70px rgba(0,2,8,.64),0 0 34px rgba(217,174,55,.08)!important;
+  backdrop-filter:blur(18px)!important
+}
+.question-box span{color:#f0d789!important}
+.primary{
+  background:linear-gradient(115deg,#173149,#285473 55%,#183c58)!important;
+  border-color:rgba(241,211,121,.85)!important;
+  box-shadow:inset 0 1px rgba(255,255,255,.13),0 14px 38px rgba(0,4,13,.62),0 0 26px rgba(226,184,59,.12)!important
+}
+.result,.casting{position:relative}
+.result:before,.casting:before{
+  content:"";position:absolute;z-index:-1;inset:-3rem -5vw;
+  background:linear-gradient(180deg,rgba(2,8,20,.58),rgba(2,8,20,.94) 18%,rgba(2,8,20,.98));
+  border-radius:40px;filter:blur(8px)
+}
+@keyframes celestial-chart-breathe{
+  0%{filter:brightness(.82) saturate(.9)}
+  100%{filter:brightness(.98) saturate(1.04)}
+}
+@media(max-width:900px){
+  .grain{background-size:auto 760px!important;background-position:center top!important}
+  .intro{padding-top:7rem!important}
+}
+@media(max-width:700px){
+  .grain{background-size:auto 650px!important;background-position:42% top!important}
+  .grain:before{background:linear-gradient(180deg,rgba(0,4,12,.12),rgba(1,7,18,.4) 48%,#020817 92%)!important}
+  .intro{padding-top:5.75rem!important}
+  .intro:after{top:35%}
+}
+@media(prefers-reduced-motion:reduce){.grain{animation:none!important}}
